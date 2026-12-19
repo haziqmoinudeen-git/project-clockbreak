@@ -1,0 +1,8 @@
+figure	script	evidence	claim
+ceiling-response	scripts/figures/render.py	evidence/boundary-dependence/ceiling_sweep.tsv	BOUNDARY-02
+paired-boundary-displacement	scripts/figures/render.py	evidence/boundary-dependence/paired_ceiling_comparison.tsv	BOUNDARY-01
+effective-prior	scripts/figures/render.py	evidence/boundary-dependence/age_histograms.tsv	PRIOR-01
+temporal-geometry	scripts/figures/render.py	evidence/temporal-prior/broad_and_unbounded_priors.tsv	PRIOR-02
+unobserved-branch	scripts/figures/render.py	evidence/likelihood/missing_tip_length_sweep.tsv	LIKELIHOOD-01
+conditional-distortion	scripts/figures/render.py	evidence/likelihood/root_integrated_contrasts.tsv	LIKELIHOOD-04
+companion-feasibility	scripts/figures/render.py	evidence/model-sensitivity/paired_lineage_feasibility.tsv	companion conditional calculation

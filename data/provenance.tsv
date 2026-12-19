@@ -1,0 +1,8 @@
+source_id	source_url	version_or_identity	contents	redistribution
+MOODY_ARTICLE	https://doi.org/10.1038/s41559-024-02461-1	2024	claims and calibration methods	citation only
+MOODY_CODE	https://github.com/sabifo4/LUCA-divtimes	GPL-3.0; analysis repository	deposited scripts and tree calibration	citation and external retrieval
+BRISTOL	https://doi.org/10.5523/bris.405xnm7ei36d2cj65nrirg3ip	LUCAdivtimes.zip; byte count 78762109363	original members, manifest CRC and SHA	non-commercial government licence v2; external retrieval
+SUPPLEMENT	https://doi.org/10.6084/m9.figshare.24428659	v3	supplementary data	specific licence unclear; external access
+PAML	https://github.com/abacus-gene/paml	7bc60a7b775f3df0ac80f0864ed10f671365c316	independent reference source	external retrieval
+HADEAN_CLOCK	https://doi.org/10.5281/zenodo.25213333	1.0.0	companion mathematics and software	MIT code; see rights notice
+COMPANION_PREPRINT	https://doi.org/10.6084/m9.figshare.35355685	v1	companion manuscript	citation only

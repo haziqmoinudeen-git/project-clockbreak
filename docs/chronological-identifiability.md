@@ -1,0 +1,7 @@
+# Absolute time–rate scale
+
+With contemporaneous tips and molecular branch products b_i=r_i Δt_i, replacing all ages by c times their values and all rates by rates/c preserves every molecular length. Reversible root-edge merging preserves the summed product. The exact likelihood therefore cannot identify absolute scale with free rates. ILN variance is unchanged by this rescaling. GBM diffusion variance per unit time transforms by 1/c, preserving variance times elapsed time. The historical temporal and clock hierarchies and external calibrations break the scale symmetry.
+
+Local compensated changes of both LUCA mirror ages also preserve the branch products after compensating affected log branch rates by log(old duration/new duration). The joint transformation has unit determinant for local translation in independent ages and log rates. Global scaling has Jacobian c^124 for the independent age coordinates and log-rate coordinates. The witness table maintains fixed direct likelihood to numerical tolerance over multiple feasible ages and records differences of time and rate densities. Scores at individual states are unnormalized densities, with no implication of integrated evidence. The absolute scale is identified only through a model combining molecular distances with calibration and rate information.
+
+[Matched molecular states](../evidence/model-sensitivity/time_rate_invariance.tsv)

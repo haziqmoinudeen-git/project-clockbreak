@@ -1,0 +1,9 @@
+toy (1, 1) high rate 1.0 shift Myr 0.0
+toy (1, 0.5) high rate 1.0 shift Myr -150.0
+toy (0.5, 1) high rate 1.0 shift Myr 150.0
+integer ceilings 8962476 90364472217488 [(4809364965217, 919373608), (7672632728965, 1116326717)]
+Q ceiling before scoring error 7.5 -2156322
+Q ceiling before scoring error 7.7 -2781276
+integer ceilings 8962476 90364472217488 [(4809364965217, 919373608), (7672632728965, 1116326717)]
+Q ceiling before scoring error 7.5 -2156322
+Q ceiling before scoring error 7.7 -2781276

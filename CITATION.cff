@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Cite Project Clockbreak with the version or commit used and the original Moody et al. publication."
+title: "Project Clockbreak"
+type: software
+version: "1.0.0"
+repository-code: "https://github.com/haziqmoinudeen-git/project-clockbreak"
+authors:
+  - given-names: Haziq
+    family-names: Moinudeen
+    affiliation: "UCL Elizabeth Garrett Anderson Institute for Women's Health"
+  - given-names: Alp
+    family-names: Duygu
+    affiliation: "UCL Department of Chemistry"
+license: MIT
+abstract: "A mathematical and computational audit of the molecular chronology of the last universal common ancestor."
+keywords:
+  - LUCA
+  - molecular dating
+  - cross-bracing
+  - temporal priors
+  - posterior boundary dependence
+  - phylogenetic likelihood

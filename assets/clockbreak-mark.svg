@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="Clockbreak mark, a circular clock arc interrupted by a geological boundary">
+  <rect width="160" height="160" rx="8" fill="#f8f5ec"/>
+  <path d="M114 38 A54 54 0 1 0 115 121" fill="none" stroke="#253036" stroke-width="9"/>
+  <path d="M117 14V146" stroke="#9d493c" stroke-width="6"/>
+  <path d="M80 24V36M25 80H37M80 123V135M42 42L51 51M42 118L51 109" stroke="#927640" stroke-width="3"/>
+  <path d="M80 80L112 53M80 80L53 97" stroke="#253036" stroke-width="5" stroke-linecap="square"/>
+  <path d="M124 47L137 36M124 113L137 124" stroke="#9d493c" stroke-width="4"/>
+  <circle cx="80" cy="80" r="5" fill="#9d493c"/>
+</svg>

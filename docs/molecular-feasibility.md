@@ -1,0 +1,11 @@
+# Companion molecular feasibility investigation
+
+[HADEAN CLOCK — Ancient protein divergence challenges a Hadean origin of life](https://doi.org/10.6084/m9.figshare.35355685), by Haziq Moinudeen and Alp Duygu, quantifies pre-LUCA EF molecular divergence independently of temporal calibration. The [repository](https://github.com/haziqmoinudeen-git/HADEAN-CLOCK) and [MIT software archive](https://doi.org/10.5281/zenodo.25213333) are complementary to Clockbreak.
+
+Under the manuscript's C60 model, relative molecular divergence is about 1.1546. A specified tenfold ancestral acceleration gives conditional duplication dates 4.685–4.882 Ga under two rate benchmarks (mean post-LUCA rate and independently calibrated descendant upper endpoint). Neither benchmark supplies a universal rate ceiling. With LUCA fixed at 4.2 Ga and 130 Myr remaining for encoded protein diversification, the required rate ratios are 37.30 and 52.43. Reserving 50 Myr for necessary preceding information–translation emergence changes the ratios to 60.62 and 85.19; reserving 100 Myr changes them to 161.64 and 227.18. These are arithmetic illustrations under non-overlapping prerequisite scenarios, not estimated waiting times. The rates are model-matched and used according to the specific manuscript configurations.
+
+A separate paired daughter-lineage sensitivity calculation uses K=b/(r1+r2). Its empirical median K is 12.68 Ga, central range 4.76–166.63 Ga, with six usable calibration events and 1000 site bootstrap replicates per event. At H=4.52 Ga with zero delay and T=4.2 Ga, the median common ancestral rate multiplier is 39.62 (14.88–520.71 empirical central range). With T=4.0,3.8,3.6,3.5 the respective medians are 24.38,17.61,13.78,12.43. At T=4.2 a preceding delay of 100 or 200 Myr raises the median to 57.64 or 105.67. Event selection, saturation, orthology, shared sites and ancient regime differences limit transfer.
+
+![Paired-lineage feasibility envelopes](../figures/companion-feasibility.png)
+
+[Paired sensitivity surface](../evidence/model-sensitivity/paired_lineage_feasibility.tsv) · [Inverted feasibility](../evidence/model-sensitivity/paired_lineage_inverse.tsv) · [HADEAN CLOCK reproducibility](https://github.com/haziqmoinudeen-git/HADEAN-CLOCK)

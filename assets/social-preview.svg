@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" role="img" aria-label="Project Clockbreak social preview">
+ <rect width="1280" height="640" fill="#253036"/>
+ <path d="M64 64H1216M64 576H1216" stroke="#927640" stroke-width="2"/>
+ <g transform="translate(58 118) scale(1.6)" fill="none"><path d="M114 38 A54 54 0 1 0 115 121" stroke="#f8f5ec" stroke-width="8"/><path d="M117 14V146" stroke="#c87865" stroke-width="6"/><path d="M80 24V36M25 80H37M80 123V135" stroke="#b6a16e" stroke-width="3"/><path d="M80 80L112 53M80 80L53 97" stroke="#f8f5ec" stroke-width="5"/><circle cx="80" cy="80" r="5" fill="#c87865"/></g>
+ <text x="345" y="183" fill="#c9b78e" font-family="DejaVu Sans,Arial" font-size="28" letter-spacing="8">PROJECT</text>
+ <text x="337" y="268" fill="#f8f5ec" font-family="DejaVu Sans,Arial" font-weight="700" font-size="78">CLOCKBREAK</text>
+ <text x="74" y="423" fill="#f8f5ec" font-family="DejaVu Sans,Arial" font-size="37">A 50 Myr change in the root ceiling</text>
+ <text x="74" y="482" fill="#c87865" font-family="DejaVu Sans,Arial" font-size="54" font-weight="700">moves LUCA by 40–43 Myr.</text>
+ <text x="74" y="548" fill="#c9b78e" font-family="DejaVu Sans,Arial" font-size="22">713,762 historical approximate-posterior draws · Four molecular-clock configurations</text>
+</svg>

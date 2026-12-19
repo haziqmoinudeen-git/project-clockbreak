@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" role="img" aria-label="Project Clockbreak, Molecular chronology, Mathematical audit, Reproducible evidence">
+ <rect width="1280" height="320" fill="#253036"/>
+ <rect x="0" y="0" width="1280" height="8" fill="#927640"/>
+ <g transform="translate(48 60) scale(1.25)" fill="none"><path d="M114 38 A54 54 0 1 0 115 121" stroke="#f8f5ec" stroke-width="8"/><path d="M117 14V146" stroke="#c87865" stroke-width="6"/><path d="M80 24V36M25 80H37M80 123V135M42 42L51 51M42 118L51 109" stroke="#b6a16e" stroke-width="3"/><path d="M80 80L112 53M80 80L53 97" stroke="#f8f5ec" stroke-width="5"/><circle cx="80" cy="80" r="5" fill="#c87865"/></g>
+ <text x="270" y="100" fill="#c9b78e" font-size="26" letter-spacing="8" font-family="DejaVu Sans,Arial,sans-serif">PROJECT</text>
+ <text x="264" y="186" fill="#f8f5ec" font-size="83" font-weight="700" letter-spacing="1.5" font-family="DejaVu Sans,Arial,sans-serif">CLOCKBREAK</text>
+ <path d="M270 220H1205" stroke="#927640"/>
+ <text x="270" y="257" fill="#f8f5ec" font-size="25" font-family="DejaVu Sans,Arial,sans-serif">Molecular chronology · Mathematical audit · Reproducible evidence</text>
+</svg>

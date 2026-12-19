@@ -1,0 +1,16 @@
+locus	tip	length	b0	exact_delta	approx_delta
+1	Aeropyrum_pernix_1	0.44	3.877723	0.0	-2.4251909491841955e-14
+2	Melainabacteria_bacterium_2	1e-06	50.0	7.275957614183426e-12	-34763947762300.64
+2	Melainabacteria_bacterium_2	0.44	50.0	7.275957614183426e-12	-9696414093539.477
+2	Melainabacteria_bacterium_2	2.0	50.0	7.275957614183426e-12	-722181102574.6431
+2	Melainabacteria_bacterium_2	8.0	50.0	7.275957614183426e-12	-4421287.420905263
+2	Melainabacteria_bacterium_2	15.0	50.0	0.0	-1.7631051203937698
+2	Melainabacteria_bacterium_2	50.0	50.0	0.0	0.0
+3	Korarchaeum_cryptofilum_1	1e-06	50.0	-1.4551915228366852e-11	-55460753200913.914
+3	Korarchaeum_cryptofilum_1	0.44	50.0	-1.4551915228366852e-11	-15469199086728.443
+3	Korarchaeum_cryptofilum_1	2.0	50.0	-1.4551915228366852e-11	-1152133473738.8735
+3	Korarchaeum_cryptofilum_1	8.0	50.0	0.0	-7053512.223575623
+3	Korarchaeum_cryptofilum_1	15.0	50.0	0.0	-2.8127742746025604
+3	Korarchaeum_cryptofilum_1	50.0	50.0	0.0	0.0
+4	Methanocaldococcus_jannaschii_1	0.44	0.042714	0.0	-7.509285479417181e-17
+5	Sulfolobus_solfataricus_1	0.44	0.0	0.0	0.0
